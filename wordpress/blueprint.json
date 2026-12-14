@@ -1,0 +1,45 @@
+{
+ "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+ "meta": {
+  "title": "Démo du thème Tribeca",
+  "author": "lucalass"
+ },
+ "landingPage": "/",
+ "preferredVersions": {
+  "php": "8.3",
+  "wp": "latest"
+ },
+ "login": true,
+ "steps": [
+  {
+   "step": "setSiteLanguage",
+   "language": "fr_FR"
+  },
+  {
+   "step": "installTheme",
+   "themeData": {
+    "resource": "git:directory",
+    "url": "https://github.com/lucalass/Tribeca",
+    "ref": "main",
+    "refType": "branch",
+    "path": "wordpress/tribeca"
+   },
+   "options": {
+    "activate": true,
+    "targetFolderName": "tribeca"
+   }
+  },
+  {
+   "step": "setSiteOptions",
+   "options": {
+    "blogname": "Tribeca",
+    "blogdescription": "Intégrateur IT à Metz : réseaux, cybersécurité, communications unifiées, maintenance et supervision.",
+    "permalink_structure": "/%postname%/"
+   }
+  },
+  {
+   "step": "runPHP",
+   "code": "<?php\nrequire '/wordpress/wp-load.php';\n$reg = WP_Block_Patterns_Registry::get_instance();\n$pc = function($s) use ($reg){ $p=$reg->get_registered('tribeca/'.$s); return $p ? $p['content'] : ''; };\n$mk = function($title,$slug,$content,$parent=0,$tpl='page-landing'){ $id=wp_insert_post(['post_type'=>'page','post_status'=>'publish','post_title'=>$title,'post_name'=>$slug,'post_content'=>$content,'post_parent'=>$parent]); if($tpl) update_post_meta($id,'_wp_page_template',$tpl); return $id; };\nforeach (get_posts(['post_type'=>['page','post'],'numberposts'=>-1,'post_status'=>'any']) as $p) wp_delete_post($p->ID,true);\n$home=$mk('Accueil','accueil',$pc('page-accueil'));\n$serv=$mk('Services','services',$pc('services').\"\\n\\n\".$pc('cta'));\nforeach(['reseaux-it'=>'Réseaux IT','cybersecurite'=>'Cybersécurité','communications-unifiees'=>'Communications unifiées','maintenance-et-supervision'=>'Maintenance et supervision'] as $s=>$t) $mk($t,$s,$pc(\"page-$s\"),$serv);\n$mk('Contact','contact',$pc('page-contact'));\n$mk('Mentions légales','mentions-legales',$pc('page-mentions-legales'),0,'');\n$blog=$mk('Actualités','actualites','',0,'');\nupdate_option('show_on_front','page'); update_option('page_on_front',$home); update_option('page_for_posts',$blog);\nforeach([['NIS 2','nis-2','2023-05-26','La directive européenne NIS 2 élargit les obligations de cybersécurité à de nombreuses entreprises.'],['CNIL : Guide GDPR 2023','cnil-guide-gdpr-2023','2023-04-07','La CNIL publie ses recommandations pour sécuriser les données personnelles.'],['Une année 2023 pleine de surprises','une-annee-2023-pleines-de-surprises','2023-01-02','Retour sur les tendances qui transforment les infrastructures IT.']] as $a)\n  wp_insert_post(['post_type'=>'post','post_status'=>'publish','post_title'=>$a[0],'post_name'=>$a[1],'post_date'=>$a[2].' 09:00:00','post_content'=>\"<!-- wp:paragraph -->\\n<p>{$a[3]}</p>\\n<!-- /wp:paragraph -->\"]);\nflush_rewrite_rules();\n"
+  }
+ ]
+}

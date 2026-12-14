@@ -1,0 +1,101 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.9/theme.json",
+	"version": 3,
+	"settings": {
+		"appearanceTools": true,
+		"useRootPaddingAwareAlignments": true,
+		"color": {
+			"defaultPalette": false,
+			"defaultGradients": false,
+			"palette": [
+				{ "slug": "base", "color": "#ffffff", "name": "Blanc" },
+				{ "slug": "alt", "color": "#eef4fd", "name": "Bleu très clair" },
+				{ "slug": "line", "color": "#d6deec", "name": "Filet" },
+				{ "slug": "ink", "color": "#0c1530", "name": "Encre" },
+				{ "slug": "muted", "color": "#47526b", "name": "Texte secondaire" },
+				{ "slug": "navy", "color": "#061340", "name": "Bleu nuit" },
+				{ "slug": "blue", "color": "#0b62c4", "name": "Bleu (texte)" },
+				{ "slug": "blue-solid", "color": "#0b70e1", "name": "Bleu Tribeca" },
+				{ "slug": "accent", "color": "#00c2a8", "name": "Turquoise" },
+				{ "slug": "on-navy", "color": "#c9d6f3", "name": "Texte sur bleu nuit" }
+			]
+		},
+		"layout": { "contentSize": "760px", "wideSize": "1240px" },
+		"spacing": {
+			"units": [ "px", "rem", "%", "vw" ],
+			"spacingSizes": [
+				{ "slug": "20", "size": "8px", "name": "XS" },
+				{ "slug": "30", "size": "16px", "name": "S" },
+				{ "slug": "40", "size": "24px", "name": "M" },
+				{ "slug": "50", "size": "clamp(28px, 4vw, 40px)", "name": "L" },
+				{ "slug": "60", "size": "clamp(40px, 6vw, 64px)", "name": "XL" },
+				{ "slug": "70", "size": "clamp(56px, 8vw, 104px)", "name": "XXL" }
+			]
+		},
+		"typography": {
+			"defaultFontSizes": false,
+			"fluid": true,
+			"fontFamilies": [
+				{
+					"slug": "inter",
+					"name": "Inter",
+					"fontFamily": "Inter, system-ui, -apple-system, 'Segoe UI', sans-serif",
+					"fontFace": [ { "fontFamily": "Inter", "fontWeight": "400 700", "fontStyle": "normal", "fontDisplay": "swap", "src": [ "file:./assets/fonts/inter.woff2" ] } ]
+				},
+				{
+					"slug": "sora",
+					"name": "Sora",
+					"fontFamily": "Sora, Inter, system-ui, sans-serif",
+					"fontFace": [ { "fontFamily": "Sora", "fontWeight": "700 800", "fontStyle": "normal", "fontDisplay": "swap", "src": [ "file:./assets/fonts/sora.woff2" ] } ]
+				}
+			],
+			"fontSizes": [
+				{ "slug": "small", "size": "15px", "name": "Petit", "fluid": false },
+				{ "slug": "medium", "size": "17px", "name": "Normal", "fluid": false },
+				{ "slug": "large", "size": "19px", "name": "Chapô", "fluid": false },
+				{ "slug": "x-large", "size": "22px", "name": "Grand", "fluid": false },
+				{ "slug": "xx-large", "size": "40px", "name": "Titre 2", "fluid": { "min": "28px", "max": "40px" } },
+				{ "slug": "huge", "size": "54px", "name": "Titre 1", "fluid": { "min": "34px", "max": "54px" } }
+			]
+		}
+	},
+	"styles": {
+		"color": { "background": "var:preset|color|base", "text": "var:preset|color|ink" },
+		"typography": { "fontFamily": "var:preset|font-family|inter", "fontSize": "var:preset|font-size|medium", "lineHeight": "1.6" },
+		"spacing": {
+			"blockGap": "var:preset|spacing|40",
+			"padding": { "left": "clamp(16px, 4vw, 40px)", "right": "clamp(16px, 4vw, 40px)" }
+		},
+		"elements": {
+			"link": {
+				"color": { "text": "var:preset|color|blue" },
+				":hover": { "typography": { "textDecoration": "none" } }
+			},
+			"heading": {
+				"typography": { "fontFamily": "var:preset|font-family|sora", "fontWeight": "700", "lineHeight": "1.1" }
+			},
+			"h1": { "typography": { "fontSize": "var:preset|font-size|huge", "letterSpacing": "-0.02em" } },
+			"h2": { "typography": { "fontSize": "var:preset|font-size|xx-large", "letterSpacing": "-0.01em" } },
+			"h3": { "typography": { "fontSize": "20px" } },
+			"button": {
+				"color": { "background": "var:preset|color|blue-solid", "text": "#ffffff" },
+				"border": { "radius": "10px" },
+				"spacing": { "padding": { "top": "13px", "bottom": "13px", "left": "22px", "right": "22px" } },
+				"typography": { "fontWeight": "600", "fontSize": "16px" },
+				":hover": { "color": { "background": "#0858b3" } }
+			}
+		},
+		"blocks": {
+			"core/navigation": { "typography": { "fontSize": "16px", "fontWeight": "500" } },
+			"core/site-title": { "typography": { "fontFamily": "var:preset|font-family|sora", "fontWeight": "800", "fontSize": "24px" } },
+			"core/details": { "typography": { "fontSize": "var:preset|font-size|medium" } }
+		}
+	},
+	"templateParts": [
+		{ "name": "header", "title": "En-tête", "area": "header" },
+		{ "name": "footer", "title": "Pied de page", "area": "footer" }
+	],
+	"customTemplates": [
+		{ "name": "page-landing", "title": "Page composée (pleine largeur)", "postTypes": [ "page" ] }
+	]
+}

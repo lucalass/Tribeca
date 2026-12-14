@@ -14,3 +14,7 @@ Settings → Pages → Source : « Deploy from a branch », branche `main`, doss
 
 ## Avant la mise en production
 Retirer `<meta name="robots" content="noindex">` et le bandeau « maquette », brancher le formulaire, compléter les mentions légales.
+
+## Thème WordPress
+Le dossier `wordpress/tribeca/` contient le thème bloc WordPress issu de cette maquette (sans Elementor).
+Installation et migration : voir `wordpress/tribeca/readme.txt`.

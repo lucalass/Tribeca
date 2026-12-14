@@ -1,0 +1,16 @@
+# Maquette – refonte du site Tribeca
+
+Maquette statique (HTML/CSS, sans framework) de la refonte de https://www.tribeca-it.fr/.
+
+- 7 pages : accueil, 4 services, contact, mentions légales
+- SEO : titles/descriptions dédiés, canonical, Open Graph, JSON-LD (ProfessionalService, Service, BreadcrumbList, FAQPage), sitemap.xml, robots.txt
+- Accessibilité visée RGAA / WCAG 2.2 AA
+
+## Publication GitHub Pages
+Settings → Pages → Source : « Deploy from a branch », branche `main`, dossier `/ (root)`.
+
+## Régénérer les pages
+`python3 _src/build.py .` (les pages sont produites à partir de `_src/build.py` et `_src/style.css`).
+
+## Avant la mise en production
+Retirer `<meta name="robots" content="noindex">` et le bandeau « maquette », brancher le formulaire, compléter les mentions légales.

@@ -20,8 +20,8 @@
    "themeData": {
     "resource": "git:directory",
     "url": "https://github.com/lucalass/Tribeca",
-    "ref": "v1.1.0",
-    "refType": "tag",
+    "ref": "version-1.1.0",
+    "refType": "branch",
     "path": "wordpress/tribeca"
    },
    "options": {

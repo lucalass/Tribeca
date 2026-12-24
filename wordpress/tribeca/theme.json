@@ -15,65 +15,48 @@
 				},
 				{
 					"slug": "alt",
-					"color": "#eef4fd",
-					"name": "Bleu très clair"
+					"color": "#f3f5f8",
+					"name": "Gris clair"
 				},
 				{
 					"slug": "line",
-					"color": "#d6deec",
+					"color": "#dde2ea",
 					"name": "Filet"
 				},
 				{
 					"slug": "ink",
-					"color": "#0c1530",
-					"name": "Encre"
+					"color": "#142a4f",
+					"name": "Encre (bleu Tribeca foncé)"
 				},
 				{
 					"slug": "muted",
-					"color": "#47526b",
+					"color": "#556070",
 					"name": "Texte secondaire"
 				},
 				{
 					"slug": "navy",
-					"color": "#061340",
-					"name": "Bleu nuit"
+					"color": "#142a4f",
+					"name": "Baie (fond sombre)"
 				},
 				{
 					"slug": "blue",
-					"color": "#0b62c4",
-					"name": "Bleu (texte)"
-				},
-				{
-					"slug": "blue-solid",
-					"color": "#0b70e1",
+					"color": "#1d5faf",
 					"name": "Bleu Tribeca"
 				},
 				{
-					"slug": "coral",
-					"color": "#c84a33",
-					"name": "Corail"
-				},
-				{
-					"slug": "coral-dark",
-					"color": "#a83a26",
-					"name": "Corail foncé"
+					"slug": "blue-solid",
+					"color": "#1d5faf",
+					"name": "Bleu Tribeca (aplat)"
 				},
 				{
 					"slug": "accent",
-					"color": "#00c2a8",
-					"name": "Turquoise"
+					"color": "#f2c230",
+					"name": "Jaune Tribeca"
 				},
 				{
 					"slug": "on-navy",
-					"color": "#eef3ff",
-					"name": "Texte sur dégradé"
-				}
-			],
-			"gradients": [
-				{
-					"slug": "tribeca",
-					"gradient": "linear-gradient(120deg, #072a82 0%, #0939ad 55%, #0c62d2 100%)",
-					"name": "Dégradé Tribeca"
+					"color": "#d9e1ee",
+					"name": "Texte sur fond sombre"
 				}
 			]
 		},
@@ -126,33 +109,18 @@
 			"fluid": true,
 			"fontFamilies": [
 				{
-					"slug": "inter",
-					"name": "Inter",
-					"fontFamily": "Inter, system-ui, -apple-system, 'Segoe UI', sans-serif",
+					"slug": "archivo",
+					"name": "Archivo",
+					"fontFamily": "Archivo, 'Helvetica Neue', Arial, sans-serif",
 					"fontFace": [
 						{
-							"fontFamily": "Inter",
-							"fontWeight": "400 700",
+							"fontFamily": "Archivo",
+							"fontWeight": "100 900",
+							"fontStretch": "62% 125%",
 							"fontStyle": "normal",
 							"fontDisplay": "swap",
 							"src": [
-								"file:./assets/fonts/inter.woff2"
-							]
-						}
-					]
-				},
-				{
-					"slug": "sora",
-					"name": "Sora",
-					"fontFamily": "Sora, Inter, system-ui, sans-serif",
-					"fontFace": [
-						{
-							"fontFamily": "Sora",
-							"fontWeight": "700 800",
-							"fontStyle": "normal",
-							"fontDisplay": "swap",
-							"src": [
-								"file:./assets/fonts/sora.woff2"
+								"file:./assets/fonts/archivo.woff2"
 							]
 						}
 					]
@@ -167,13 +135,13 @@
 				},
 				{
 					"slug": "medium",
-					"size": "17px",
+					"size": "18px",
 					"name": "Normal",
 					"fluid": false
 				},
 				{
 					"slug": "large",
-					"size": "19px",
+					"size": "21px",
 					"name": "Chapô",
 					"fluid": false
 				},
@@ -185,20 +153,20 @@
 				},
 				{
 					"slug": "xx-large",
-					"size": "40px",
+					"size": "38px",
 					"name": "Titre 2",
 					"fluid": {
-						"min": "28px",
-						"max": "40px"
+						"min": "27px",
+						"max": "38px"
 					}
 				},
 				{
 					"slug": "huge",
-					"size": "54px",
+					"size": "64px",
 					"name": "Titre 1",
 					"fluid": {
-						"min": "34px",
-						"max": "54px"
+						"min": "38px",
+						"max": "64px"
 					}
 				}
 			]
@@ -210,9 +178,9 @@
 			"text": "var:preset|color|ink"
 		},
 		"typography": {
-			"fontFamily": "var:preset|font-family|inter",
+			"fontFamily": "var:preset|font-family|archivo",
 			"fontSize": "var:preset|font-size|medium",
-			"lineHeight": "1.6"
+			"lineHeight": "1.55"
 		},
 		"spacing": {
 			"blockGap": "var:preset|spacing|40",
@@ -227,22 +195,25 @@
 					"text": "var:preset|color|blue"
 				},
 				":hover": {
-					"typography": {
-						"textDecoration": "none"
+					"color": {
+						"text": "var:preset|color|ink"
 					}
 				}
 			},
 			"heading": {
 				"typography": {
-					"fontFamily": "var:preset|font-family|sora",
-					"fontWeight": "700",
-					"lineHeight": "1.1"
+					"fontFamily": "var:preset|font-family|archivo",
+					"fontWeight": "800",
+					"lineHeight": "1.02"
+				},
+				"color": {
+					"text": "var:preset|color|ink"
 				}
 			},
 			"h1": {
 				"typography": {
 					"fontSize": "var:preset|font-size|huge",
-					"letterSpacing": "-0.02em"
+					"letterSpacing": "-0.015em"
 				}
 			},
 			"h2": {
@@ -253,32 +224,33 @@
 			},
 			"h3": {
 				"typography": {
-					"fontSize": "20px"
+					"fontSize": "21px",
+					"fontWeight": "700"
 				}
 			},
 			"button": {
 				"color": {
-					"background": "var:preset|color|coral",
+					"background": "var:preset|color|ink",
 					"text": "#ffffff"
 				},
 				"border": {
-					"radius": "999px"
+					"radius": "4px"
 				},
 				"spacing": {
 					"padding": {
-						"top": "13px",
-						"bottom": "13px",
+						"top": "14px",
+						"bottom": "14px",
 						"left": "22px",
 						"right": "22px"
 					}
 				},
 				"typography": {
-					"fontWeight": "700",
+					"fontWeight": "600",
 					"fontSize": "16px"
 				},
 				":hover": {
 					"color": {
-						"background": "var:preset|color|coral-dark"
+						"background": "var:preset|color|blue"
 					}
 				}
 			}
@@ -290,16 +262,15 @@
 					"fontWeight": "500"
 				}
 			},
-			"core/site-title": {
-				"typography": {
-					"fontFamily": "var:preset|font-family|sora",
-					"fontWeight": "800",
-					"fontSize": "24px"
-				}
-			},
 			"core/details": {
 				"typography": {
 					"fontSize": "var:preset|font-size|medium"
+				}
+			},
+			"core/site-title": {
+				"typography": {
+					"fontWeight": "800",
+					"fontSize": "24px"
 				}
 			}
 		}

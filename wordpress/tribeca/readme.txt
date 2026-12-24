@@ -12,18 +12,20 @@ Testé sur WordPress 7.2 : toutes les pages se chargent dans l'éditeur sans blo
 * Gabarits : accueil, page, page composée (pleine largeur), article, actualités, archives, recherche, 404.
 * En-tête collant avec menu Services déroulant, Actualités, Contact et bouton « Portail client ».
 * Pied de page avec coordonnées, liens et signature.
-* Direction artistique : dégradé bleu Tribeca, boutons corail (contraste AA), logo sur cartouche blanc.
+* Direction artistique : blanc, encre bleu Tribeca et une touche de jaune reprise du liseré du logo.
+  Élément signature : la « baie », qui présente les quatre pôles comme les unités d'un rack
+  (bloc Groupe « rack » et ses lignes « rack-row », modifiables dans l'éditeur).
 * Compositions prêtes à l'emploi (Ajouter une page > choisir une composition « Tribeca ») :
   accueil, Services, Réseaux IT, Cybersécurité, Communications unifiées, Maintenance et supervision,
-  À propos, Notre équipe, Références, Contact, Mentions légales, ainsi que les sections « Grille des services », « Questions fréquentes »
+  À propos, Notre équipe, Références, Contact, Mentions légales, ainsi que les sections « Baie des services », « Questions fréquentes »
   et « Appel à l'action ».
 * Styles de blocs : Carte (groupe), Coches et Étapes (listes).
-* Polices Inter et Sora hébergées dans le thème : aucun appel à Google Fonts, donc pas de transfert de données hors UE.
+* Police Archivo (largeur variable) hébergée dans le thème : aucun appel à Google Fonts, donc pas de transfert de données hors UE.
 * Données structurées : ProfessionalService (accueil), Service (pages enfants de « Services »),
   FAQPage (blocs Détails portant la classe « faq »). Désactivables avec le filtre tribeca_disable_json_ld.
 * Allègement : emojis, generator, RSD et shortlink retirés.
-* Animations discrètes : survols, fondu entre les pages (View Transitions), apparition des sections
-  au défilement (assets/reveal.js, moins de 1 Ko). Toutes coupées si le visiteur a activé
+* Mouvement retenu : voyants de la baie qui s'allument au chargement, fondu court entre les pages
+  (View Transitions), fondu des sections au défilement. Tout est coupé si le visiteur a activé
   « réduire les animations » dans son système.
 
 == Mise en place sur le site existant ==
@@ -43,7 +45,7 @@ Faire d'abord une sauvegarde complète (fichiers et base), idéalement sur une c
 4. Créer une page « Mentions légales » (/mentions-legales/) à partir de sa composition et la compléter.
 5. Logo : Apparence > Éditeur > Identité du site (ou bloc Logo du site), choisir le logo Tribeca
    déjà présent dans la médiathèque. Dès qu'un logo est défini, le titre texte s'efface
-   automatiquement dans l'en-tête et dans le cartouche du pied de page.
+   automatiquement dans l'en-tête et le pied de page.
 6. Formulaire de contact : dans Contact Form 7, créer un formulaire nommé exactement
    « Contact Tribeca » avec le modèle ci-dessous. La page Contact l'affiche automatiquement.
 7. Une fois tout vérifié, désactiver puis supprimer Elementor, Slider Revolution, rselements et les thèmes

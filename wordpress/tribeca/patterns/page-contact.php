@@ -8,15 +8,15 @@
  * Viewport Width: 1400
  */
 ?>
-<!-- wp:group {"gradient":"tribeca","textColor":"base","align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70"},"margin":{"top":"0","bottom":"0"}}},"layout":{"type":"constrained"},"tagName":"section"} -->
-<section class="wp-block-group alignfull has-base-color has-text-color has-tribeca-gradient-background has-background" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--70);padding-bottom:var(--wp--preset--spacing--70)"><!-- wp:columns {"align":"wide","verticalAlignment":"center"} -->
+<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70"},"margin":{"top":"0","bottom":"0"}}},"layout":{"type":"constrained"},"tagName":"section"} -->
+<section class="wp-block-group alignfull" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--70);padding-bottom:var(--wp--preset--spacing--70)"><!-- wp:columns {"align":"wide","verticalAlignment":"center"} -->
 <div class="wp-block-columns alignwide are-vertically-aligned-center"><!-- wp:column {"width":"70%","verticalAlignment":"center"} -->
-<div class="wp-block-column is-vertically-aligned-center" style="flex-basis:70%"><!-- wp:heading {"textColor":"base","level":1} -->
-<h1 class="wp-block-heading has-base-color has-text-color">Parlons de votre projet</h1>
+<div class="wp-block-column is-vertically-aligned-center" style="flex-basis:70%"><!-- wp:heading {"level":1} -->
+<h1 class="wp-block-heading">Parlons de votre projet</h1>
 <!-- /wp:heading -->
 
-<!-- wp:paragraph {"textColor":"on-navy","fontSize":"large"} -->
-<p class="has-large-font-size has-on-navy-color has-text-color">Audit, devis, question technique : décrivez votre besoin, nous vous recontactons rapidement. Client sous contrat ? Utilisez le portail pour vos demandes de support.</p>
+<!-- wp:paragraph {"textColor":"muted","fontSize":"large"} -->
+<p class="has-large-font-size has-muted-color has-text-color">Audit, devis, question technique : décrivez votre besoin, nous vous recontactons rapidement. Client sous contrat ? Utilisez le portail pour vos demandes de support.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:buttons -->
@@ -64,7 +64,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
-<p><strong>Horaires</strong><br>Du lundi au vendredi, de 9 h à 17 h</p>
+<p><strong>Horaires</strong><br>Du lundi au vendredi, de 9&nbsp;h à 17&nbsp;h</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->

@@ -7,7 +7,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'TRIBECA_VERSION', '1.1.0' );
+define( 'TRIBECA_VERSION', '1.2.0' );
 
 /**
  * Réglages du thème.

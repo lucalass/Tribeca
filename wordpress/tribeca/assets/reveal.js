@@ -1,18 +1,29 @@
-/* Apparition discrète des sections au défilement. Sans effet si l'utilisateur réduit les animations. */
+/* Tribeca : allumage des voyants de la baie au chargement, puis fondu discret des sections. */
 ( function () {
-	if ( ! ( 'IntersectionObserver' in window ) || window.matchMedia( '(prefers-reduced-motion: reduce)' ).matches ) {
-		return;
-	}
-	var root = document.documentElement;
-	var targets = [];
-	document.querySelectorAll( '.wp-block-post-content > section:not(:first-child) > .alignwide > *' ).forEach( function ( el ) {
-		var isGrid = el.classList.contains( 'is-layout-grid' ) || el.classList.contains( 'is-style-steps' );
-		Array.prototype.push.apply( targets, isGrid ? Array.prototype.slice.call( el.children ) : [ el ] );
+	var calm = window.matchMedia( '(prefers-reduced-motion: reduce)' ).matches;
+
+	// Voyants : s'allument l'un après l'autre, une seule fois.
+	document.querySelectorAll( '.rack' ).forEach( function ( rack ) {
+		var rows = rack.querySelectorAll( '.rack-row' );
+		rows.forEach( function ( row, i ) {
+			if ( calm ) {
+				row.classList.add( 'is-on' );
+			} else {
+				setTimeout( function () { row.classList.add( 'is-on' ); }, 250 + i * 180 );
+			}
+		} );
 	} );
-	if ( ! targets.length ) {
+
+	if ( calm || ! ( 'IntersectionObserver' in window ) ) {
 		return;
 	}
-	root.classList.add( 'js-reveal' );
+
+	// Sections : fondu à l'arrivée dans l'écran.
+	var sections = document.querySelectorAll( '.wp-block-post-content > section:not(:first-child)' );
+	if ( ! sections.length ) {
+		return;
+	}
+	document.documentElement.classList.add( 'js-reveal' );
 	var io = new IntersectionObserver( function ( entries ) {
 		entries.forEach( function ( e ) {
 			if ( e.isIntersecting ) {
@@ -20,16 +31,13 @@
 				io.unobserve( e.target );
 			}
 		} );
-	}, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 } );
-	targets.forEach( function ( el ) {
-		var group = el.parentElement ? Array.prototype.indexOf.call( el.parentElement.children, el ) : 0;
-		el.classList.add( 'reveal' );
-		el.style.transitionDelay = Math.min( group, 4 ) * 70 + 'ms';
-		var r = el.getBoundingClientRect();
-		if ( r.top < window.innerHeight ) {
-			el.classList.add( 'is-visible' );
+	}, { rootMargin: '0px 0px -10% 0px' } );
+	sections.forEach( function ( s ) {
+		s.classList.add( 'reveal' );
+		if ( s.getBoundingClientRect().top < window.innerHeight ) {
+			s.classList.add( 'is-visible' );
 		} else {
-			io.observe( el );
+			io.observe( s );
 		}
 	} );
 } )();

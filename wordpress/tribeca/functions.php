@@ -7,7 +7,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'TRIBECA_VERSION', '1.0.0' );
+define( 'TRIBECA_VERSION', '1.1.0' );
 
 /**
  * Réglages du thème.
@@ -25,6 +25,7 @@ add_action( 'after_setup_theme', 'tribeca_setup' );
  */
 function tribeca_assets() {
 	wp_enqueue_style( 'tribeca', get_theme_file_uri( 'assets/theme.css' ), array(), TRIBECA_VERSION );
+	wp_enqueue_script( 'tribeca-reveal', get_theme_file_uri( 'assets/reveal.js' ), array(), TRIBECA_VERSION, array( 'strategy' => 'defer', 'in_footer' => true ) );
 }
 add_action( 'wp_enqueue_scripts', 'tribeca_assets' );
 

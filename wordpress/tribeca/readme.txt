@@ -22,6 +22,9 @@ Testé sur WordPress 7.2 : toutes les pages se chargent dans l'éditeur sans blo
 * Données structurées : ProfessionalService (accueil), Service (pages enfants de « Services »),
   FAQPage (blocs Détails portant la classe « faq »). Désactivables avec le filtre tribeca_disable_json_ld.
 * Allègement : emojis, generator, RSD et shortlink retirés.
+* Animations discrètes : survols, fondu entre les pages (View Transitions), apparition des sections
+  au défilement (assets/reveal.js, moins de 1 Ko). Toutes coupées si le visiteur a activé
+  « réduire les animations » dans son système.
 
 == Mise en place sur le site existant ==
 

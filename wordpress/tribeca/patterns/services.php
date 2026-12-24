@@ -13,8 +13,8 @@
 
 <!-- wp:group {"layout":{"type":"grid","minimumColumnWidth":"260px"}} -->
 <div class="wp-block-group"><!-- wp:group {"className":"is-style-card","style":{"spacing":{"padding":{"top":"28px","right":"28px","bottom":"28px","left":"28px"}}},"layout":{"type":"default"}} -->
-<div class="wp-block-group is-style-card" style="padding-top:28px;padding-right:28px;padding-bottom:28px;padding-left:28px"><!-- wp:image {"width":"52px","height":"52px","sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full is-resized"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/img/icon-net.svg' ) ); ?>" alt="" style="width:52px;height:52px"/></figure>
+<div class="wp-block-group is-style-card" style="padding-top:28px;padding-right:28px;padding-bottom:28px;padding-left:28px"><!-- wp:image {"width":"40px","height":"40px","sizeSlug":"full","linkDestination":"none"} -->
+<figure class="wp-block-image size-full is-resized"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/img/icon-net.svg' ) ); ?>" alt="" style="width:40px;height:40px"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:heading {"level":3} -->
@@ -31,8 +31,8 @@
 <!-- /wp:group -->
 
 <!-- wp:group {"className":"is-style-card","style":{"spacing":{"padding":{"top":"28px","right":"28px","bottom":"28px","left":"28px"}}},"layout":{"type":"default"}} -->
-<div class="wp-block-group is-style-card" style="padding-top:28px;padding-right:28px;padding-bottom:28px;padding-left:28px"><!-- wp:image {"width":"52px","height":"52px","sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full is-resized"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/img/icon-sec.svg' ) ); ?>" alt="" style="width:52px;height:52px"/></figure>
+<div class="wp-block-group is-style-card" style="padding-top:28px;padding-right:28px;padding-bottom:28px;padding-left:28px"><!-- wp:image {"width":"40px","height":"40px","sizeSlug":"full","linkDestination":"none"} -->
+<figure class="wp-block-image size-full is-resized"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/img/icon-sec.svg' ) ); ?>" alt="" style="width:40px;height:40px"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:heading {"level":3} -->
@@ -49,8 +49,8 @@
 <!-- /wp:group -->
 
 <!-- wp:group {"className":"is-style-card","style":{"spacing":{"padding":{"top":"28px","right":"28px","bottom":"28px","left":"28px"}}},"layout":{"type":"default"}} -->
-<div class="wp-block-group is-style-card" style="padding-top:28px;padding-right:28px;padding-bottom:28px;padding-left:28px"><!-- wp:image {"width":"52px","height":"52px","sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full is-resized"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/img/icon-uc.svg' ) ); ?>" alt="" style="width:52px;height:52px"/></figure>
+<div class="wp-block-group is-style-card" style="padding-top:28px;padding-right:28px;padding-bottom:28px;padding-left:28px"><!-- wp:image {"width":"40px","height":"40px","sizeSlug":"full","linkDestination":"none"} -->
+<figure class="wp-block-image size-full is-resized"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/img/icon-uc.svg' ) ); ?>" alt="" style="width:40px;height:40px"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:heading {"level":3} -->
@@ -67,8 +67,8 @@
 <!-- /wp:group -->
 
 <!-- wp:group {"className":"is-style-card","style":{"spacing":{"padding":{"top":"28px","right":"28px","bottom":"28px","left":"28px"}}},"layout":{"type":"default"}} -->
-<div class="wp-block-group is-style-card" style="padding-top:28px;padding-right:28px;padding-bottom:28px;padding-left:28px"><!-- wp:image {"width":"52px","height":"52px","sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full is-resized"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/img/icon-sup.svg' ) ); ?>" alt="" style="width:52px;height:52px"/></figure>
+<div class="wp-block-group is-style-card" style="padding-top:28px;padding-right:28px;padding-bottom:28px;padding-left:28px"><!-- wp:image {"width":"40px","height":"40px","sizeSlug":"full","linkDestination":"none"} -->
+<figure class="wp-block-image size-full is-resized"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/img/icon-sup.svg' ) ); ?>" alt="" style="width:40px;height:40px"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:heading {"level":3} -->

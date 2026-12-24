@@ -10,7 +10,7 @@ html{scroll-padding-top:96px}
 @media (max-width:782px){.admin-bar .site-header{top:46px}}
 .site-header .wp-block-navigation-item__content{padding:10px 12px;border-radius:8px}
 .site-header .wp-block-navigation-item__content:hover{background:var(--wp--preset--color--alt)}
-.site-header .current-menu-item>.wp-block-navigation-item__content,.site-header [aria-current=page]{color:var(--wp--preset--color--blue);background:var(--wp--preset--color--alt)}
+.site-header .current-menu-item>.wp-block-navigation-item__content,.site-header .wp-block-navigation [aria-current=page]{color:var(--wp--preset--color--blue);background:var(--wp--preset--color--alt)}
 .wp-block-navigation__responsive-container-open,.wp-block-navigation__responsive-container-close{min-width:44px;min-height:44px;justify-content:center}
 
 /* Cartes */
@@ -31,7 +31,7 @@ html{scroll-padding-top:96px}
 .is-style-steps>li strong{display:block;font-family:var(--wp--preset--font-family--sora);font-size:20px;color:var(--wp--preset--color--ink);margin-bottom:4px}
 
 /* Chiffres clés du bandeau */
-.hero-facts{border-top:1px solid #23346a;padding-top:24px}
+.hero-facts{border-top:1px solid rgba(255,255,255,.28);padding-top:24px}
 .hero-facts p{margin:0}
 
 /* FAQ */
@@ -49,3 +49,21 @@ html{scroll-padding-top:96px}
 .footer-links{list-style:none;padding-left:0}
 .footer-links li{margin:6px 0}
 .wp-block-column>.wp-block-heading:not(:first-child){margin-top:1.4em}
+
+/* Logo : cartouche blanc ; le titre texte s'efface dès qu'un logo est défini */
+.logo-cartouche{box-shadow:0 8px 24px rgba(3,18,70,.28);width:fit-content}
+.logo-cartouche .wp-block-site-title a{color:var(--wp--preset--color--blue-solid);text-decoration:none}
+:where(.logo-cartouche,.site-brand):has(.wp-block-site-logo img) .wp-block-site-title{display:none}
+.site-brand .wp-block-site-title a{color:var(--wp--preset--color--ink);text-decoration:none}
+
+/* Pied de page */
+.site-footer a{text-decoration:none}
+.site-footer a:hover{text-decoration:underline}
+.site-footer .footer-links li{margin:8px 0}
+.site-footer .wp-block-social-links .wp-social-link{width:40px;height:40px;display:grid;place-items:center}
+
+/* Contenus à compléter (visibles pour l'équipe, à remplacer avant la mise en ligne) */
+.a-completer{border:2px dashed #e0a100;background:#fff8e1;color:#5a4300;border-radius:10px;padding:10px 14px}
+.member-photo img{border-radius:50%;background:var(--wp--preset--color--alt)}
+.logo-slot{border:2px dashed var(--wp--preset--color--line);border-radius:12px;min-height:96px;display:grid;place-items:center;color:var(--wp--preset--color--muted);font-weight:600}
+.wp-site-blocks>footer.wp-block-template-part{margin-block-start:0}

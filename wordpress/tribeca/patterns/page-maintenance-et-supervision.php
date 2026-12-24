@@ -8,8 +8,8 @@
  * Viewport Width: 1400
  */
 ?>
-<!-- wp:group {"backgroundColor":"navy","textColor":"base","align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70"},"margin":{"top":"0","bottom":"0"}}},"layout":{"type":"constrained"},"tagName":"section"} -->
-<section class="wp-block-group alignfull has-base-color has-text-color has-navy-background-color has-background" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--70);padding-bottom:var(--wp--preset--spacing--70)"><!-- wp:columns {"align":"wide","verticalAlignment":"center"} -->
+<!-- wp:group {"gradient":"tribeca","textColor":"base","align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70"},"margin":{"top":"0","bottom":"0"}}},"layout":{"type":"constrained"},"tagName":"section"} -->
+<section class="wp-block-group alignfull has-base-color has-text-color has-tribeca-gradient-background has-background" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--70);padding-bottom:var(--wp--preset--spacing--70)"><!-- wp:columns {"align":"wide","verticalAlignment":"center"} -->
 <div class="wp-block-columns alignwide are-vertically-aligned-center"><!-- wp:column {"width":"55%","verticalAlignment":"center"} -->
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:55%"><!-- wp:heading {"textColor":"base","level":1} -->
 <h1 class="wp-block-heading has-base-color has-text-color">Maintenance et supervision</h1>
@@ -168,23 +168,23 @@
 <!-- /wp:group --></section>
 <!-- /wp:group -->
 
-<!-- wp:group {"backgroundColor":"blue-solid","textColor":"base","align":"full","className":"tribeca-cta","style":{"spacing":{"padding":{"top":"48px","bottom":"48px"},"margin":{"top":"0","bottom":"0"}}},"layout":{"type":"constrained"},"tagName":"section"} -->
-<section class="wp-block-group alignfull tribeca-cta has-base-color has-text-color has-blue-solid-background-color has-background" style="margin-top:0;margin-bottom:0;padding-top:48px;padding-bottom:48px"><!-- wp:group {"align":"wide","layout":{"type":"default"}} -->
+<!-- wp:group {"backgroundColor":"alt","align":"full","className":"tribeca-cta","style":{"spacing":{"padding":{"top":"56px","bottom":"56px"},"margin":{"top":"0","bottom":"0"}}},"layout":{"type":"constrained"},"tagName":"section"} -->
+<section class="wp-block-group alignfull tribeca-cta has-alt-background-color has-background" style="margin-top:0;margin-bottom:0;padding-top:56px;padding-bottom:56px"><!-- wp:group {"align":"wide","layout":{"type":"default"}} -->
 <div class="wp-block-group alignwide"><!-- wp:columns {"align":"wide","verticalAlignment":"center"} -->
 <div class="wp-block-columns alignwide are-vertically-aligned-center"><!-- wp:column {"verticalAlignment":"center"} -->
-<div class="wp-block-column is-vertically-aligned-center"><!-- wp:heading {"textColor":"base","level":2} -->
-<h2 class="wp-block-heading has-base-color has-text-color">Un projet, une question ?</h2>
+<div class="wp-block-column is-vertically-aligned-center"><!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Un projet, une question ?</h2>
 <!-- /wp:heading -->
 
-<!-- wp:paragraph {"textColor":"base"} -->
-<p class="has-base-color has-text-color">Nos équipes vous répondent du lundi au vendredi, de 9 h à 17 h.</p>
+<!-- wp:paragraph {"fontSize":"large","textColor":"muted"} -->
+<p class="has-large-font-size has-muted-color has-text-color">Nos équipes vous répondent du lundi au vendredi, de 9 h à 17 h.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column -->
 
 <!-- wp:column {"verticalAlignment":"center"} -->
 <div class="wp-block-column is-vertically-aligned-center"><!-- wp:buttons -->
-<div class="wp-block-buttons"><!-- wp:button {"backgroundColor":"base","textColor":"navy"} -->
-<div class="wp-block-button"><a class="wp-block-button__link has-navy-color has-base-background-color has-text-color has-background wp-element-button" href="/contact/">Demander un échange</a></div>
+<div class="wp-block-buttons"><!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/contact/">Demander un échange</a></div>
 <!-- /wp:button -->
 
 <!-- wp:button {"className":"is-style-outline"} -->

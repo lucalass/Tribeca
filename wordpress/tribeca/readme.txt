@@ -12,9 +12,10 @@ Testé sur WordPress 7.2 : toutes les pages se chargent dans l'éditeur sans blo
 * Gabarits : accueil, page, page composée (pleine largeur), article, actualités, archives, recherche, 404.
 * En-tête collant avec menu Services déroulant, Actualités, Contact et bouton « Portail client ».
 * Pied de page avec coordonnées, liens et signature.
+* Direction artistique : dégradé bleu Tribeca, boutons corail (contraste AA), logo sur cartouche blanc.
 * Compositions prêtes à l'emploi (Ajouter une page > choisir une composition « Tribeca ») :
-  accueil, Réseaux IT, Cybersécurité, Communications unifiées, Maintenance et supervision,
-  Contact, Mentions légales, ainsi que les sections « Grille des services », « Questions fréquentes »
+  accueil, Services, Réseaux IT, Cybersécurité, Communications unifiées, Maintenance et supervision,
+  À propos, Notre équipe, Références, Contact, Mentions légales, ainsi que les sections « Grille des services », « Questions fréquentes »
   et « Appel à l'action ».
 * Styles de blocs : Carte (groupe), Coches et Étapes (listes).
 * Polices Inter et Sora hébergées dans le thème : aucun appel à Google Fonts, donc pas de transfert de données hors UE.
@@ -31,12 +32,15 @@ Faire d'abord une sauvegarde complète (fichiers et base), idéalement sur une c
    ouvrir la page, supprimer l'ancien contenu Elementor, insérer la composition Tribeca correspondante,
    choisir le modèle « Page composée (pleine largeur) », puis mettre à jour.
    Adresses conservées : /, /services/, /services/reseaux-it/, /services/cybersecurite/,
-   /services/communications-unifiees/, /services/maintenance-et-supervision/, /contact/.
-3. Créer une page « Actualités » (/actualites/) et la définir comme page des articles
-   (Réglages > Lecture). Les articles existants (NIS 2, CNIL…) gardent leur adresse.
+   /services/communications-unifiees/, /services/maintenance-et-supervision/, /contact/, /blog/.
+   Nouvelles pages à créer : /a-propos/, /notre-equipe/, /references/.
+   Les encadrés jaunes « À compléter » signalent les contenus à fournir par Tribeca
+   (équipe, certifications, logos clients, études de cas) : les remplacer avant la mise en ligne.
+3. La page « Blog » existante (/blog/) reste la page des articles (Réglages > Lecture). Les articles existants (NIS 2, CNIL…) gardent leur adresse.
 4. Créer une page « Mentions légales » (/mentions-legales/) à partir de sa composition et la compléter.
-5. Logo : Apparence > Éditeur > En-tête, bloc Logo du site. Si le logo contient déjà le nom,
-   supprimer le bloc Titre du site à côté.
+5. Logo : Apparence > Éditeur > Identité du site (ou bloc Logo du site), choisir le logo Tribeca
+   déjà présent dans la médiathèque. Dès qu'un logo est défini, le titre texte s'efface
+   automatiquement dans l'en-tête et dans le cartouche du pied de page.
 6. Formulaire de contact : dans Contact Form 7, créer un formulaire nommé exactement
    « Contact Tribeca » avec le modèle ci-dessous. La page Contact l'affiche automatiquement.
 7. Une fois tout vérifié, désactiver puis supprimer Elementor, Slider Revolution, rselements et les thèmes

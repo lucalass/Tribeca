@@ -1,0 +1,37 @@
+<!-- wp:template-part {"slug":"header","tagName":"header"} /-->
+
+<!-- wp:group {"tagName": "main", "style": {"spacing": {"margin": {"top": "0"}, "blockGap": "0"}}, "layout": {"type": "default"}} -->
+<main class="wp-block-group" style="margin-top:0"><!-- wp:group {"align": "full", "className": "hero hero-post", "layout": {"type": "constrained"}} -->
+<div class="wp-block-group alignfull hero hero-post"><!-- wp:group {"align": "wide", "className": "", "layout": {"type": "default"}} -->
+<div class="wp-block-group alignwide"><!-- wp:query-title {"type":"archive","showPrefix":false} /--></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName": "section", "align": "full", "className": "section", "layout": {"type": "constrained"}} -->
+<section class="wp-block-group alignfull section"><!-- wp:query {"queryId": 2, "query": {"perPage": 9, "pages": 0, "offset": 0, "postType": "post", "order": "desc", "orderBy": "date", "inherit": true}, "align": "wide", "className": "news"} -->
+<div class="wp-block-query alignwide news"><!-- wp:post-template -->
+<!-- wp:post-date {"format":"j F Y"} /-->
+
+<!-- wp:post-title {"level":2,"isLink":true} /-->
+
+<!-- wp:post-excerpt {"moreText":"Lire la suite","excerptLength":22} /-->
+<!-- /wp:post-template -->
+
+<!-- wp:query-pagination -->
+<!-- wp:query-pagination-previous /-->
+
+<!-- wp:query-pagination-numbers /-->
+
+<!-- wp:query-pagination-next /-->
+<!-- /wp:query-pagination -->
+
+<!-- wp:query-no-results -->
+<!-- wp:paragraph -->
+<p>Aucun article pour le moment.</p>
+<!-- /wp:paragraph -->
+<!-- /wp:query-no-results --></div>
+<!-- /wp:query --></section>
+<!-- /wp:group --></main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"footer"} /-->

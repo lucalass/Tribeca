@@ -1,0 +1,193 @@
+/* Tribeca 2026 : compléments au theme.json. */
+:root{
+  --night:var(--wp--preset--color--night);--deep:var(--wp--preset--color--deep);--blue:var(--wp--preset--color--blue);
+  --pale:var(--wp--preset--color--pale);--line:var(--wp--preset--color--line);--coral:var(--wp--preset--color--coral);--muted:var(--wp--preset--color--muted);
+  /* Silhouette du bouclier du logo, utilisée comme cadre photo. */
+  --shield:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 190 240' preserveAspectRatio='none'%3E%3Cpath d='M95 0C122 24 154 37 190 41V132C190 184 150 222 95 240C40 222 0 184 0 132V41C36 37 68 24 95 0Z'/%3E%3C/svg%3E");
+}
+.wp-site-blocks>*{margin-block-start:0}
+:where(.wp-site-blocks) :focus-visible{outline:3px solid var(--coral);outline-offset:3px;border-radius:3px}
+h1,h2,h3{text-wrap:balance}
+p,li{text-wrap:pretty}
+.section{padding-block:clamp(56px,8vw,112px)}
+.tint{background:var(--pale)}
+
+/* En-tête */
+header.wp-block-template-part{position:sticky;top:0;z-index:50}
+.admin-bar header.wp-block-template-part{top:var(--wp-admin--admin-bar--height,32px)}
+.site-header{background:#fff;border-bottom:1px solid var(--line)}
+.site-logo img{display:block;width:150px;height:auto}
+.site-header .wp-block-navigation-item__content{padding:10px 4px}
+.site-header .wp-block-navigation-item__content:hover{color:var(--blue)}
+.site-header .current-menu-item>.wp-block-navigation-item__content{color:var(--blue)}
+.wp-block-navigation .portal a.wp-block-navigation-item__content{background:var(--deep);color:#fff;border-radius:6px;padding:10px 18px!important}
+.wp-block-navigation .portal a.wp-block-navigation-item__content:hover{background:var(--blue);color:#fff}
+.site-header .wp-block-navigation__submenu-container{border:1px solid var(--line)!important;border-radius:8px;padding:8px;min-width:260px!important;box-shadow:0 18px 40px -20px rgba(6,19,64,.35)}
+.wp-block-navigation__responsive-container-open,.wp-block-navigation__responsive-container-close{min-width:44px;min-height:44px;display:flex;align-items:center;justify-content:center}
+@media(min-width:600px){.wp-block-navigation__responsive-container-open:not(.always-shown){display:none}}
+
+.site-header .is-menu-open .wp-block-navigation__submenu-container{border:0!important;box-shadow:none}
+
+/* Bandeau bleu et bouclier */
+.hero{background:linear-gradient(90deg,var(--deep) 10%,var(--blue));color:#fff;overflow:clip}
+.hero h1{color:#fff;margin:0}
+.hero a:where(:not(.wp-element-button)){color:#fff}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(24px,5vw,80px);align-items:center}
+.hero-grid>*{margin:0}
+.hero-text{padding-block:clamp(40px,6vw,72px)}
+.hero-lead{font-size:clamp(19px,1.7vw,23px);line-height:1.45;max-width:36ch;margin-top:20px}
+.hero .wp-block-buttons{margin-top:32px}
+.shield{margin:0;justify-self:center;width:100%;aspect-ratio:19/24;-webkit-mask:var(--shield) center/100% 100% no-repeat;mask:var(--shield) center/100% 100% no-repeat}
+.shield img{width:100%;height:100%;object-fit:cover;display:block}
+.hero-home .hero-grid{padding-bottom:104px}
+.hero-home h1{font-size:clamp(46px,8vw,112px);line-height:.95;letter-spacing:-.035em}
+.hero-home .shield{max-width:390px;margin-block:48px 0}
+.hero-page .hero-grid{min-height:340px}
+.hero-page .shield{max-width:230px;margin-block:36px}
+.hero-post .wp-block-post-date{margin-bottom:12px}
+.hero-post{padding-block:clamp(40px,6vw,72px)}
+.hero-post h1{font-size:clamp(32px,4.6vw,56px)}
+.crumbs{font-size:16px;margin:0 0 18px}
+.crumbs a{text-underline-offset:4px;text-decoration-thickness:1px}
+
+/* Quatre pôles : un seul panneau qui chevauche le bandeau */
+.poles-wrap{margin-top:-104px!important;position:relative;z-index:1}
+.poles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:#fff;border-radius:10px;box-shadow:0 30px 60px -36px rgba(6,19,64,.5);border:1px solid var(--line)}
+.pole{position:relative;margin:0;padding:32px 26px 34px;border-left:1px solid var(--line)}
+.pole:first-child{border-left:0}
+.pole .wp-block-image{margin:0 0 18px}.pole img{width:76px;height:76px;transition:transform .3s ease}
+.pole h3,.pole h2{font-size:22px;margin:0 0 10px}
+.pole p{font-size:16px;color:var(--muted);margin:0}
+.pole h3 a,.entry a{color:inherit;text-decoration:none}
+.pole h3 a::after,.entry h2 a::after{content:"";position:absolute;inset:0}
+.pole:hover h3,.entry:hover h2{color:var(--blue)}
+
+/* Image et texte */
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,6vw,88px);align-items:center}
+.split>*{margin:0}
+.split.top{align-items:start}
+.split figure img{width:100%;border-radius:10px;display:block;aspect-ratio:4/3;object-fit:cover}
+.split.flip>figure{order:2}
+.split h2{margin:0 0 20px}
+.big{font-size:clamp(20px,2vw,25px);line-height:1.4;color:var(--night)}
+.quiet{color:var(--muted)}
+
+/* Prestations : titre fixe à gauche, liste à droite */
+.sticky{position:sticky;top:120px}
+.row{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:8px 32px;padding-block:26px;border-top:1px solid #c9d7ee;margin:0}
+.row:last-child{border-bottom:1px solid #c9d7ee}
+.row>*{margin:0}
+.row h3{font-size:22px}
+.is-style-coches{list-style:none;padding:0}
+.is-style-coches li{position:relative;padding:5px 0 5px 30px}
+.is-style-coches li::before{content:"";position:absolute;left:4px;top:11px;width:7px;height:12px;border:solid var(--blue);border-width:0 2.5px 2.5px 0;transform:rotate(42deg)}
+
+/* Méthodologie */
+.method{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:clamp(28px,5vw,72px)}
+.method>*{margin:0}
+.method-title{background:var(--coral);color:#fff;border-radius:10px;padding:clamp(28px,3.4vw,48px);display:flex;flex-direction:column;justify-content:space-between;gap:40px}
+.method-title h2{color:#fff;margin:0}
+.method-title .wp-block-buttons{margin:0}
+.method-steps{list-style:none;counter-reset:s;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:36px 48px;align-content:center}
+.method-steps li{counter-increment:s;color:var(--muted)}
+.method-steps li::before{content:counter(s) ".";display:block;color:var(--coral);font-weight:700;font-size:46px;line-height:1}
+.method-steps strong{display:block;color:var(--night);font-size:22px;margin:8px 0 6px}
+
+/* Appel */
+.call{background:var(--night);color:#fff}
+.call h2{color:#fff;margin:0}
+.call-grid{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:28px 48px}
+.call-grid>*{margin:0}
+.phone{font-size:clamp(38px,6vw,76px);font-weight:700;letter-spacing:-.02em;line-height:1;white-space:nowrap}
+.phone a{color:#fff;text-decoration:none}.phone a:hover{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:10px}
+
+/* Actualités */
+.news .wp-block-post-template{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px);list-style:none;padding:0;margin:40px 0 0}
+.news .wp-block-post{margin:0}
+.news .wp-block-post-date{color:var(--muted);font-size:16px}
+.news .wp-block-post-title{font-size:25px;margin:8px 0 12px}
+.news .wp-block-post-title a{color:var(--night);text-decoration:none}.news .wp-block-post-title a:hover{color:var(--blue)}
+.news .wp-block-post-excerpt{margin:0;color:var(--muted)}
+.news .wp-block-post-excerpt__more-text{margin-top:12px}
+
+/* Index des services */
+.entry{position:relative;display:grid;grid-template-columns:110px minmax(0,.8fr) minmax(0,1.2fr);gap:12px clamp(20px,4vw,56px);align-items:start;padding-block:40px;border-top:1px solid var(--line);margin:0}
+.entry:first-child{border-top:0}
+.entry>*{margin:0}
+.entry img{width:96px;height:96px;transition:transform .3s ease}
+.entry h2{font-size:clamp(25px,2.6vw,34px);transition:color .2s}
+.entry .quiet{margin-top:12px}
+.entry .more{margin-top:14px;font-weight:600;color:var(--blue)}
+
+/* Points numérotés de la page supervision */
+.points{padding:0;margin:0;list-style:none;counter-reset:p;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px)}
+.points li{counter-increment:p}
+.points li::before{content:counter(p) ".";display:block;font-size:46px;font-weight:700;color:var(--blue);line-height:1;margin-bottom:14px}
+
+/* Contact */
+.contact-grid{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.5fr);gap:clamp(28px,5vw,72px)}
+.contact-grid>*{margin:0}
+.contact-card{background:linear-gradient(200deg,#2f7fe0,var(--deep) 75%);color:#fff;border-radius:10px;padding:clamp(28px,3vw,44px)}
+.contact-card h2{color:#fff;margin:0 0 28px}.contact-card a{color:#fff}
+.contact-form,.wpcf7-form{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.contact-form .full{grid-column:1/-1}
+.contact-form label,.wpcf7 label{font-weight:600;display:block}
+.contact-form :is(input,textarea),.wpcf7 :is(input:not([type=submit],[type=checkbox]),textarea,select){display:block;box-sizing:border-box;width:100%;margin-top:8px;padding:13px 14px;font:inherit;font-weight:400;background:var(--pale);border:1px solid #8494b5;border-radius:6px;color:var(--night)}
+.contact-form button:disabled{opacity:.6;cursor:not-allowed}
+.form-note{font-size:15px;color:var(--muted);margin:14px 0 0}
+
+/* Pied de page */
+.site-footer{border-top:1px solid var(--line);background:#fff;font-size:16px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px 56px}
+.footer-grid>*{margin:0}
+.footer-grid h2{font-size:20px;margin:0 0 14px}
+.footer-grid ul{list-style:none;padding:0;margin:0}.footer-grid li{padding:4px 0}
+.site-footer a{color:var(--night);text-underline-offset:4px}
+.site-footer a:not(:hover){text-decoration-color:transparent}
+.site-footer .linkedin a{text-decoration-color:currentColor}
+.footer-logo img{width:60px;height:auto}
+.legal{color:var(--muted);font-size:15px;margin-top:36px}
+
+.wp-element-button{transition:background-color .2s ease,color .2s ease}
+.on-blue .wp-element-button{background:#fff;color:var(--deep)}
+.on-blue .wp-element-button:hover{background:var(--pale);color:var(--deep)}
+
+@media(max-width:900px){
+  .poles{grid-template-columns:1fr 1fr}.pole:nth-child(3){border-left:0}.pole:nth-child(n+3){border-top:1px solid var(--line)}
+  .split,.method,.contact-grid{grid-template-columns:minmax(0,1fr)}
+  .split.flip>figure{order:0}.sticky{position:static}
+  .news .wp-block-post-template,.points{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:600px){
+  .hero-grid{grid-template-columns:minmax(0,1fr) 84px;gap:16px;align-items:center}
+  .hero-home .hero-grid{grid-template-columns:minmax(0,1fr);padding-bottom:120px;gap:0}
+  .hero-home .shield{max-width:210px;margin-block:0 8px}
+  .hero-home .hero-text{padding-bottom:28px}
+  .hero-page .hero-grid{min-height:220px}.hero-page .shield{margin-block:24px}
+  .poles{grid-template-columns:minmax(0,1fr)}
+  .pole{display:grid;grid-template-columns:60px minmax(0,1fr);column-gap:16px;padding:22px;border-left:0}
+  .pole+.pole{border-top:1px solid var(--line)}
+  .pole .wp-block-image{grid-row:span 2;margin:0}.pole img{width:56px;height:56px}
+  .row,.method-steps,.footer-grid,.contact-form,.wpcf7-form{grid-template-columns:minmax(0,1fr)}
+  .entry{grid-template-columns:minmax(0,1fr)}.entry img{width:72px;height:72px}
+}
+
+/* Mouvement : uniquement au changement de page et au survol. */
+@media(prefers-reduced-motion:no-preference){
+  html{scroll-behavior:smooth}
+  .pole:hover img,.entry:hover img{transform:translateY(-4px)}
+  @view-transition{navigation:auto}
+  header.wp-block-template-part{view-transition-name:entete}
+  .hero{view-transition-name:bandeau}
+  .shield{view-transition-name:bouclier}
+  ::view-transition-group(entete){z-index:3}
+  ::view-transition-group(bouclier){z-index:2}
+  ::view-transition-group(bandeau),::view-transition-group(bouclier){animation-duration:.45s;animation-timing-function:cubic-bezier(.3,.7,.2,1)}
+  ::view-transition-image-pair(bandeau){overflow:clip}
+  ::view-transition-old(bandeau),::view-transition-new(bandeau){height:100%;object-fit:cover;object-position:left center}
+  ::view-transition-old(bandeau){animation:tb-out .12s ease both}
+  ::view-transition-old(root){animation:tb-out .15s ease both}
+  ::view-transition-new(root){animation:tb-in .35s .1s ease both}
+  @keyframes tb-out{to{opacity:0}}
+  @keyframes tb-in{from{opacity:0;transform:translateY(10px)}}
+}

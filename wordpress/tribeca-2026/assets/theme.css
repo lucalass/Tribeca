@@ -103,9 +103,7 @@ header.wp-block-template-part{position:sticky;top:0;z-index:50}
 .appel::before{content:"";position:absolute;right:3%;top:-32%;height:122%;aspect-ratio:19/24;background:var(--deep);opacity:.55;-webkit-mask:var(--shield) center/100% 100% no-repeat;mask:var(--shield) center/100% 100% no-repeat}
 .appel>*{position:relative}
 .phone{container-type:inline-size;margin:clamp(30px,3vw,40px) 0 0;font-weight:700;line-height:1;white-space:nowrap}
-.phone a{position:relative;display:flex;justify-content:space-between;padding-bottom:.14em;font-size:13.4cqw;letter-spacing:-.02em}
-.phone a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:#a9cdf7;transform:scaleX(0);transform-origin:left}
-.phone a:is(:hover,:focus-visible)::after{transform:none}
+.phone a{position:relative;display:flex;justify-content:space-between;font-size:13.4cqw;letter-spacing:-.02em}
 .paire{display:flex}
 .ch{display:block;clip-path:inset(0 -.1em)}
 .ch>span{position:relative;display:block}
@@ -277,7 +275,6 @@ header.wp-block-template-part{position:sticky;top:0;z-index:50}
   .split figure:hover img,.shield:hover img{transform:scale(1.05)}
   .row:hover h3,.footer-links a:hover{transform:translateX(6px)}
   .footer-links a{display:inline-block;vertical-align:top;margin-bottom:-3px}
-  .phone a::after{transition:transform .5s cubic-bezier(.2,.7,.2,1)}
   .method-steps li::before,.points li::before{transform-origin:left bottom}
   :is(.method-steps,.points) li:hover::before{transform:scale(1.18)}
   .footer-logo a:hover img{transform:translateY(-3px) scale(1.08)}

@@ -1,0 +1,60 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"settings": {
+		"appearanceTools": true,
+		"useRootPaddingAwareAlignments": true,
+		"color": {
+			"defaultPalette": false, "defaultGradients": false,
+			"palette": [
+				{ "slug": "base", "color": "#ffffff", "name": "Blanc" },
+				{ "slug": "pale", "color": "#f1f6fc", "name": "Bleu très pâle" },
+				{ "slug": "line", "color": "#dbe4f2", "name": "Filet" },
+				{ "slug": "muted", "color": "#4d5870", "name": "Texte secondaire" },
+				{ "slug": "night", "color": "#061340", "name": "Bleu nuit Tribeca" },
+				{ "slug": "deep", "color": "#03228f", "name": "Bleu profond Tribeca" },
+				{ "slug": "blue", "color": "#0b66d0", "name": "Bleu vif Tribeca" },
+				{ "slug": "coral", "color": "#bd523e", "name": "Corail Tribeca" }
+			]
+		},
+		"layout": { "contentSize": "720px", "wideSize": "1220px" },
+		"typography": {
+			"defaultFontSizes": false,
+			"fontFamilies": [ {
+				"slug": "livvic", "name": "Livvic", "fontFamily": "Livvic, 'Segoe UI', system-ui, sans-serif",
+				"fontFace": [
+					{ "fontFamily": "Livvic", "fontWeight": "400", "fontStyle": "normal", "fontDisplay": "swap", "src": [ "file:./assets/fonts/livvic-latin-400-normal.woff2" ] },
+					{ "fontFamily": "Livvic", "fontWeight": "500", "fontStyle": "normal", "fontDisplay": "swap", "src": [ "file:./assets/fonts/livvic-latin-500-normal.woff2" ] },
+					{ "fontFamily": "Livvic", "fontWeight": "600", "fontStyle": "normal", "fontDisplay": "swap", "src": [ "file:./assets/fonts/livvic-latin-600-normal.woff2" ] },
+					{ "fontFamily": "Livvic", "fontWeight": "700", "fontStyle": "normal", "fontDisplay": "swap", "src": [ "file:./assets/fonts/livvic-latin-700-normal.woff2" ] }
+				]
+			} ],
+			"fontSizes": [
+				{ "slug": "small", "size": "16px", "name": "Petit" },
+				{ "slug": "medium", "size": "18px", "name": "Normal" },
+				{ "slug": "large", "size": "23px", "name": "Chapô" }
+			]
+		}
+	},
+	"styles": {
+		"color": { "background": "var:preset|color|base", "text": "var:preset|color|night" },
+		"typography": { "fontFamily": "var:preset|font-family|livvic", "fontSize": "var:preset|font-size|medium", "lineHeight": "1.6" },
+		"spacing": { "blockGap": "20px", "padding": { "left": "clamp(18px, 4vw, 48px)", "right": "clamp(18px, 4vw, 48px)" } },
+		"elements": {
+			"link": { "color": { "text": "var:preset|color|blue" } },
+			"heading": { "typography": { "fontWeight": "700", "lineHeight": "1.1", "letterSpacing": "-0.02em" } },
+			"h1": { "typography": { "fontSize": "clamp(36px, 6vw, 76px)", "lineHeight": "1" } },
+			"h2": { "typography": { "fontSize": "clamp(30px, 3.6vw, 46px)" } },
+			"h3": { "typography": { "fontSize": "24px", "letterSpacing": "-0.01em" } },
+			"button": {
+				"color": { "background": "var:preset|color|deep", "text": "#ffffff" },
+				"border": { "radius": "6px" },
+				"spacing": { "padding": { "top": "14px", "bottom": "14px", "left": "24px", "right": "24px" } },
+				"typography": { "fontWeight": "600", "fontSize": "17px" },
+				":hover": { "color": { "background": "var:preset|color|blue", "text": "#ffffff" } }
+			}
+		},
+		"blocks": { "core/navigation": { "typography": { "fontSize": "17px", "fontWeight": "600" } } }
+	},
+	"templateParts": [ { "name": "header", "title": "En-tête", "area": "header" }, { "name": "footer", "title": "Pied de page", "area": "footer" } ]
+}

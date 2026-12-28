@@ -8,8 +8,8 @@
 <!-- wp:group {"className": "site-footer", "layout": {"type": "default"}} -->
 <div class="wp-block-group site-footer"><!-- wp:group {"className": "footer-main", "layout": {"type": "constrained"}} -->
 <div class="wp-block-group footer-main"><!-- wp:group {"align": "wide", "className": "footer-grid", "layout": {"type": "default"}} -->
-<div class="wp-block-group alignwide footer-grid"><!-- wp:group {"className": "", "layout": {"type": "default"}} -->
-<div class="wp-block-group"><!-- wp:image {"sizeSlug": "full", "linkDestination": "custom", "className": "footer-logo"} -->
+<div class="wp-block-group alignwide footer-grid"><!-- wp:group {"className": "footer-marque", "layout": {"type": "default"}} -->
+<div class="wp-block-group footer-marque"><!-- wp:image {"sizeSlug": "full", "linkDestination": "custom", "className": "footer-logo"} -->
 <figure class="wp-block-image size-full footer-logo"><a href="/"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/img/bouclier-tribeca.png' ) ); ?>" alt="Tribeca, accueil"/></a></figure>
 <!-- /wp:image -->
 
@@ -62,10 +62,6 @@
 
 <!-- wp:list-item {"className": "i-mail"} -->
 <li class="i-mail"><a href="mailto:contact@tribeca-it.fr">contact@tribeca-it.fr</a></li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item {"className": "i-heure"} -->
-<li class="i-heure">Lun-Ven 09h-17h</li>
 <!-- /wp:list-item --></ul>
 <!-- /wp:list --></div>
 <!-- /wp:group --></div>

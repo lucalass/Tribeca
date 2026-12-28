@@ -10,6 +10,7 @@ defined( 'ABSPATH' ) || exit;
 require get_theme_file_path( 'inc/pages.php' );
 require get_theme_file_path( 'inc/actualites.php' );
 require get_theme_file_path( 'inc/redaction.php' );
+require get_theme_file_path( 'inc/appel.php' );
 
 add_action(
 	'after_setup_theme',

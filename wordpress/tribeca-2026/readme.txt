@@ -14,6 +14,12 @@ Contenus et identité du site Tribeca actuel, dans une mise en page modernisée.
 3. Contact : créer dans Contact Form 7 un formulaire nommé exactement « Contact Tribeca ».
    Il remplace automatiquement l'aperçu inactif de la page Contact.
 
+== Bandeau d'appel ==
+
+* Le numéro se modifie dans le paragraphe du bandeau (classe « phone ») : le texte et le lien « tel: ».
+* Les chiffres défilent à l'arrivée à l'écran et au survol (assets/appel.js, inc/appel.php), sauf si le visiteur
+  a demandé à réduire les animations.
+
 == Actualités ==
 
 * La page Actualités met à la une l'article épinglé (option « Épingler » de l'éditeur), sinon le plus récent.

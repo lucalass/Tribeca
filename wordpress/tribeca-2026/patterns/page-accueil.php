@@ -36,7 +36,7 @@
 <section class="wp-block-group alignfull poles-wrap"><!-- wp:group {"align": "wide", "className": "poles", "layout": {"type": "default"}} -->
 <div class="wp-block-group alignwide poles"><!-- wp:group {"className": "pole", "layout": {"type": "default"}} -->
 <div class="wp-block-group pole"><!-- wp:image {"sizeSlug": "full"} -->
-<figure class="wp-block-image size-full"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/img/icone-reseaux.webp' ) ); ?>" alt=""/></figure>
+<figure class="wp-block-image size-full"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/img/icone-reseaux.svg' ) ); ?>" alt=""/></figure>
 <!-- /wp:image -->
 
 <!-- wp:heading {"level": 3} -->
@@ -50,7 +50,7 @@
 
 <!-- wp:group {"className": "pole", "layout": {"type": "default"}} -->
 <div class="wp-block-group pole"><!-- wp:image {"sizeSlug": "full"} -->
-<figure class="wp-block-image size-full"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/img/icone-cybersecurite.webp' ) ); ?>" alt=""/></figure>
+<figure class="wp-block-image size-full"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/img/icone-cybersecurite.svg' ) ); ?>" alt=""/></figure>
 <!-- /wp:image -->
 
 <!-- wp:heading {"level": 3} -->
@@ -64,7 +64,7 @@
 
 <!-- wp:group {"className": "pole", "layout": {"type": "default"}} -->
 <div class="wp-block-group pole"><!-- wp:image {"sizeSlug": "full"} -->
-<figure class="wp-block-image size-full"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/img/icone-communications.webp' ) ); ?>" alt=""/></figure>
+<figure class="wp-block-image size-full"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/img/icone-communications.svg' ) ); ?>" alt=""/></figure>
 <!-- /wp:image -->
 
 <!-- wp:heading {"level": 3} -->
@@ -78,7 +78,7 @@
 
 <!-- wp:group {"className": "pole", "layout": {"type": "default"}} -->
 <div class="wp-block-group pole"><!-- wp:image {"sizeSlug": "full"} -->
-<figure class="wp-block-image size-full"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/img/icone-supervision.webp' ) ); ?>" alt=""/></figure>
+<figure class="wp-block-image size-full"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/img/icone-supervision.svg' ) ); ?>" alt=""/></figure>
 <!-- /wp:image -->
 
 <!-- wp:heading {"level": 3} -->

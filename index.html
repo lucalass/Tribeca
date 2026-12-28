@@ -301,15 +301,16 @@ header.wp-block-template-part{position:sticky;top:0;z-index:50}
 .site-footer{font-size:16px;color:var(--muted)}
 .site-footer>*{margin:0}
 .footer-main{background:#f4f6fa;padding-block:clamp(30px,3vw,42px)}
-.footer-grid{display:grid;grid-template-columns:.8fr 1.5fr auto;gap:28px clamp(32px,5vw,72px)}
+.footer-grid{display:grid;grid-template-columns:1.2fr 1fr auto;gap:28px clamp(32px,5vw,72px)}
 .footer-grid>*{margin:0}
 .footer-grid h2{color:var(--night);font-size:18px;margin:0 0 8px}
 .site-footer ul{list-style:none;padding:0;margin:0}
 .footer-grid li{padding:4px 0}
-.footer-links{display:grid;grid-template-columns:repeat(2,auto);justify-content:start;column-gap:40px}
 .footer-marque{display:grid;grid-template-columns:auto 1fr;align-items:center;align-content:start;gap:12px 14px}
 .footer-marque>*{margin:0!important}
-.footer-marque p{grid-column:1/-1;grid-row:2;font-size:15px}
+.footer-marque .footer-logo{grid-column:1/-1}
+.footer-marque .wp-block-social-links{grid-area:2/1}
+.footer-marque p{grid-area:2/2;font-size:15px}
 .site-footer a{color:inherit;text-decoration:none}
 .site-footer a:hover{color:var(--deep)}
 .footer-logo{margin:0}.footer-logo a{display:inline-block}.footer-logo img{display:block;width:40px;height:auto}
@@ -377,7 +378,7 @@ header.wp-block-template-part{position:sticky;top:0;z-index:50}
   .is-style-ressources li:hover{transform:translateX(6px)}
   .split figure:hover img,.shield:hover img{transform:scale(1.05)}
   .row:hover h3,.footer-links a:hover{transform:translateX(6px)}
-  .footer-links a{display:inline-block}
+  .footer-links a{display:inline-block;vertical-align:top;margin-bottom:-3px}
   .phone a::after{transition:transform .5s cubic-bezier(.2,.7,.2,1)}
   .method-steps li::before,.points li::before{transform-origin:left bottom}
   :is(.method-steps,.points) li:hover::before{transform:scale(1.18)}

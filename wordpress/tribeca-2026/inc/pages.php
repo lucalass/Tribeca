@@ -50,11 +50,24 @@ function tb26_create_pages() {
 		$created[]    = $title;
 	}
 
+	// Thèmes des actualités : les contributeurs ne peuvent pas en créer eux-mêmes.
+	$themes = array();
+	foreach ( array( 'cybersecurite' => 'Cybersécurité', 'reseaux' => 'Réseaux', 'vie-equipe' => 'Vie de l’équipe' ) as $slug => $name ) {
+		$term = get_term_by( 'slug', $slug, 'category' );
+		if ( ! $term ) {
+			$new  = wp_insert_term( $name, 'category', array( 'slug' => $slug ) );
+			$term = is_wp_error( $new ) ? null : get_term( $new['term_id'] );
+		}
+		$themes[ $slug ] = $term ? $term->term_id : 0;
+	}
+
 	foreach ( require __DIR__ . '/articles.php' as $article ) {
 		if ( get_page_by_path( $article['post_name'], OBJECT, 'post' ) ) {
 			continue;
 		}
-		$article['post_status'] = 'publish';
+		$article['post_status']   = 'publish';
+		$article['post_category'] = array_filter( array( $themes[ $article['theme'] ] ) );
+		unset( $article['theme'] );
 		wp_insert_post( wp_slash( $article ) );
 		$created[] = $article['post_title'];
 	}

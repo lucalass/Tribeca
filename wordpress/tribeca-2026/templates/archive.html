@@ -1,33 +1,55 @@
 <!-- wp:template-part {"slug":"header","tagName":"header"} /-->
 
 <!-- wp:group {"tagName": "main", "style": {"spacing": {"margin": {"top": "0"}, "blockGap": "0"}}, "layout": {"type": "default"}} -->
-<main class="wp-block-group" style="margin-top:0"><!-- wp:group {"align": "full", "className": "hero hero-post", "layout": {"type": "constrained"}} -->
-<div class="wp-block-group alignfull hero hero-post"><!-- wp:group {"align": "wide", "className": "", "layout": {"type": "default"}} -->
-<div class="wp-block-group alignwide"><!-- wp:query-title {"type":"archive","showPrefix":false} /--></div>
-<!-- /wp:group --></div>
+<main class="wp-block-group" style="margin-top:0"><!-- wp:group {"tagName": "section", "align": "full", "className": "hero hero-article", "layout": {"type": "constrained"}} -->
+<section class="wp-block-group alignfull hero hero-article"><!-- wp:group {"align": "wide", "className": "hero-text", "layout": {"type": "default"}} -->
+<div class="wp-block-group alignwide hero-text"><!-- wp:paragraph {"className": "crumbs"} -->
+<p class="crumbs"><a href="/">Tribeca</a> / <a href="/blog/">Actualités</a></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:query-title {"type":"archive","showPrefix":false} /-->
+
+<!-- wp:paragraph {"className": "hero-lead"} -->
+<p class="hero-lead">Veille cybersécurité, projets et vie de l’équipe.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></section>
 <!-- /wp:group -->
 
-<!-- wp:group {"tagName": "section", "align": "full", "className": "section", "layout": {"type": "constrained"}} -->
-<section class="wp-block-group alignfull section"><!-- wp:query {"queryId": 2, "query": {"perPage": 9, "pages": 0, "offset": 0, "postType": "post", "order": "desc", "orderBy": "date", "inherit": true}, "align": "wide", "className": "news"} -->
+<!-- wp:group {"tagName": "section", "align": "full", "className": "section tint", "layout": {"type": "constrained"}} -->
+<section class="wp-block-group alignfull section tint"><!-- wp:group {"align": "wide", "className": "", "layout": {"type": "default"}} -->
+<div class="wp-block-group alignwide"><!-- wp:categories {"className":"filtre"} /--></div>
+<!-- /wp:group -->
+
+<!-- wp:query {"queryId": 2, "query": {"perPage": 9, "pages": 0, "offset": 0, "postType": "post", "order": "desc", "orderBy": "date", "inherit": true}, "align": "wide", "className": "news"} -->
 <div class="wp-block-query alignwide news"><!-- wp:post-template -->
-<!-- wp:post-date {"format":"j F Y"} /-->
+<!-- wp:group {"className": "carte", "layout": {"type": "default"}} -->
+<div class="wp-block-group carte"><!-- wp:post-featured-image /-->
+
+<!-- wp:group {"className": "carte-texte", "layout": {"type": "default"}} -->
+<div class="wp-block-group carte-texte"><!-- wp:group {"className": "meta", "layout": {"type": "default"}} -->
+<div class="wp-block-group meta"><!-- wp:post-terms {"term":"category","separator":" "} /-->
+
+<!-- wp:post-date {"format":"j F Y"} /--></div>
+<!-- /wp:group -->
 
 <!-- wp:post-title {"level":2,"isLink":true} /-->
 
-<!-- wp:post-excerpt {"moreText":"Lire la suite","excerptLength":22} /-->
+<!-- wp:post-excerpt {"excerptLength":22} /--></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
 <!-- /wp:post-template -->
 
 <!-- wp:query-pagination -->
-<!-- wp:query-pagination-previous /-->
+<!-- wp:query-pagination-previous {"label":"Articles plus récents"} /-->
 
 <!-- wp:query-pagination-numbers /-->
 
-<!-- wp:query-pagination-next /-->
+<!-- wp:query-pagination-next {"label":"Articles plus anciens"} /-->
 <!-- /wp:query-pagination -->
 
 <!-- wp:query-no-results -->
 <!-- wp:paragraph -->
-<p>Aucun article pour le moment.</p>
+<p>Pas d’autre article pour le moment.</p>
 <!-- /wp:paragraph -->
 <!-- /wp:query-no-results --></div>
 <!-- /wp:query --></section>

@@ -8,6 +8,8 @@
 defined( 'ABSPATH' ) || exit;
 
 require get_theme_file_path( 'inc/pages.php' );
+require get_theme_file_path( 'inc/actualites.php' );
+require get_theme_file_path( 'inc/redaction.php' );
 
 add_action(
 	'after_setup_theme',
@@ -30,6 +32,7 @@ add_action(
 	function () {
 		register_block_pattern_category( 'tribeca-2026', array( 'label' => 'Tribeca 2026' ) );
 		register_block_style( 'core/list', array( 'name' => 'coches', 'label' => 'Coches' ) );
+		register_block_style( 'core/list', array( 'name' => 'ressources', 'label' => 'Liens et documents' ) );
 		add_shortcode( 'tribeca_contact', 'tb26_contact_form' );
 	}
 );

@@ -103,13 +103,60 @@ header.wp-block-template-part{position:sticky;top:0;z-index:50}
 .phone a{color:#fff;text-decoration:none}.phone a:hover{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:10px}
 
 /* Actualités */
-.news .wp-block-post-template{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px);list-style:none;padding:0;margin:40px 0 0}
-.news .wp-block-post{margin:0}
-.news .wp-block-post-date{color:var(--muted);font-size:16px}
-.news .wp-block-post-title{font-size:25px;margin:8px 0 12px}
-.news .wp-block-post-title a{color:var(--night);text-decoration:none}.news .wp-block-post-title a:hover{color:var(--blue)}
-.news .wp-block-post-excerpt{margin:0;color:var(--muted)}
-.news .wp-block-post-excerpt__more-text{margin-top:12px}
+.titre-lien{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 32px}
+.titre-lien>*{margin:0}
+.wp-block-query .wp-block-post-template{list-style:none;padding:0;margin:0}
+.news .wp-block-post-template{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px clamp(24px,3vw,44px);margin-top:36px}
+.wp-block-query .wp-block-post{margin:0}
+.carte{position:relative}
+.carte *{margin-block:0}
+.meta{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;font-size:16px;color:var(--muted)}
+.taxonomy-category a{position:relative;z-index:1;display:inline-block;font-weight:600;font-size:15px;line-height:1.5;padding:3px 10px;border-radius:5px;background:#dce9fb;color:var(--deep);text-decoration:none}
+.taxonomy-category a[href*=equipe]{background:#fbe3dd;color:#8a3323}
+.taxonomy-category a[href*=reseau]{background:#d9eefc;color:#0a4a86}
+.taxonomy-category a[href]:hover{background:var(--deep);color:#fff}
+.news .carte-texte{margin-top:18px}
+.news .wp-block-post-title{font-size:24px;margin:10px 0}
+.carte .wp-block-post-title a{color:var(--night);text-decoration:none}
+.carte .wp-block-post-title a::after{content:"";position:absolute;inset:0}
+.carte:hover .wp-block-post-title a{color:var(--blue)}
+.news .wp-block-post-excerpt{color:var(--muted)}
+.carte .wp-block-post-featured-image{overflow:hidden;border-radius:10px;aspect-ratio:16/9}
+.carte .wp-block-post-featured-image img{width:100%;height:100%;object-fit:cover;display:block}
+.visuel{position:relative;overflow:hidden;border-radius:10px;aspect-ratio:16/9;background:var(--deep)}
+.visuel-reseau{background:var(--blue)}.visuel-equipe{background:var(--coral)}.visuel-autre{background:var(--night)}
+.visuel::before,.visuel span{-webkit-mask:var(--shield) center/100% 100% no-repeat;mask:var(--shield) center/100% 100% no-repeat}
+.visuel::before{content:"";position:absolute;width:78%;aspect-ratio:19/24;right:-22%;top:-18%;background:rgba(255,255,255,.1)}
+.visuel span{position:absolute;inset:0;margin:auto;height:74%;aspect-ratio:19/24;display:grid;place-items:center;background:#fff}
+.visuel svg{width:54%;display:block}
+.une .carte{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(24px,5vw,72px);align-items:center}
+.une :is(.visuel,.wp-block-post-featured-image){aspect-ratio:4/3}
+.une .wp-block-post-title{font-size:clamp(36px,5vw,68px);margin:14px 0 16px}
+.une .wp-block-post-excerpt{font-size:clamp(19px,1.8vw,23px);line-height:1.5}
+.filtre{list-style:none;display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0}
+.filtre a{display:block;font-weight:600;font-size:16px;line-height:1.2;padding:11px 15px;border-radius:6px;border:1px solid var(--line);background:#fff;color:var(--night);text-decoration:none}
+.filtre a:hover{border-color:var(--blue);color:var(--blue)}
+.filtre .current-cat>a{background:var(--deep);border-color:var(--deep);color:#fff}
+.wp-block-query-pagination{margin-top:48px}
+
+/* Page article */
+.hero-article .hero-lead{max-width:52ch}
+.article-grid{display:grid;grid-template-columns:200px minmax(0,720px);gap:clamp(28px,6vw,96px)}
+.article-grid>*{margin:0}
+.hero-article .shield{max-width:230px;margin-block:36px}
+.article-infos{font-size:17px;font-weight:600;display:flex;flex-direction:column;gap:18px}
+.article-infos *{margin:0}
+.libelle,.article-infos .wp-block-post-terms__prefix{display:block;font-size:15px;font-weight:400;color:var(--muted)}
+.taxonomy-post_tag a{color:inherit;text-decoration:none}
+.taxonomy-post_tag a:hover{color:var(--blue)}
+.article-corps>p:first-child{font-size:clamp(19px,1.8vw,23px);line-height:1.5}
+.article-corps>h2{font-size:32px;margin:44px 0 18px}
+.article-corps img{border-radius:10px;height:auto}
+.is-style-ressources{list-style:none;padding:0}
+.is-style-ressources li{position:relative;display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px;padding:20px 22px;margin-bottom:10px;background:var(--pale);border-radius:8px;color:var(--muted)}
+.is-style-ressources a{color:var(--night);font-weight:600;text-decoration:none}
+.is-style-ressources a::after{content:"";position:absolute;inset:0}
+.is-style-ressources li:hover{background:#dce9fb}
 
 /* Index des services */
 .entry{position:relative;display:grid;grid-template-columns:110px minmax(0,.8fr) minmax(0,1.2fr);gap:12px clamp(20px,4vw,56px);align-items:start;padding-block:40px;border-top:1px solid var(--line);margin:0}
@@ -172,7 +219,7 @@ header.wp-block-template-part{position:sticky;top:0;z-index:50}
   .poles{grid-template-columns:1fr 1fr}.pole:nth-child(3){border-left:0}.pole:nth-child(n+3){border-top:1px solid var(--line)}
   .split,.method,.contact-grid{grid-template-columns:minmax(0,1fr)}
   .split.flip>figure{order:0}.sticky{position:static}
-  .news .wp-block-post-template,.points{grid-template-columns:minmax(0,1fr)}
+  .news .wp-block-post-template,.points,.une .carte,.article-grid{grid-template-columns:minmax(0,1fr)}
 }
 @media(max-width:600px){
   .hero-grid{grid-template-columns:minmax(0,1fr) 84px;gap:16px;align-items:center}
@@ -189,10 +236,10 @@ header.wp-block-template-part{position:sticky;top:0;z-index:50}
 }
 
 /* Survol : trait qui se déroule sous les liens. */
-.site-header .wp-block-navigation-item:not(.portal)>a .wp-block-navigation-item__label,.footer-links a,.footer-contact a,.footer-nav a,.entry .more,.news .wp-block-post-title a,.wp-block-post-excerpt__more-link,.crumbs a{text-decoration:none!important;background:linear-gradient(currentColor,currentColor) 0 100%/0 2px no-repeat;padding-bottom:3px}
-.crumbs a,.wp-block-post-excerpt__more-link{background-size:100% 1px}
-:is(.site-header .wp-block-navigation-item:not(.portal)>a:is(:hover,:focus-visible) .wp-block-navigation-item__label,.footer-links a:is(:hover,:focus-visible),.footer-contact a:is(:hover,:focus-visible),.footer-nav a:is(:hover,:focus-visible),.entry:is(:hover,:focus-within) .more,.news .wp-block-post-title a:is(:hover,:focus-visible)){background-size:100% 2px}
-:is(.crumbs a,.wp-block-post-excerpt__more-link):hover{background-size:100% 3px}
+.site-header .wp-block-navigation-item:not(.portal)>a .wp-block-navigation-item__label,.footer-links a,.footer-contact a,.footer-nav a,.entry .more,.carte .wp-block-post-title a,.titre-lien p a,.crumbs a{text-decoration:none!important;background:linear-gradient(currentColor,currentColor) 0 100%/0 2px no-repeat;padding-bottom:3px}
+.crumbs a,.titre-lien p a{background-size:100% 1px}
+:is(.site-header .wp-block-navigation-item:not(.portal)>a:is(:hover,:focus-visible) .wp-block-navigation-item__label,.footer-links a:is(:hover,:focus-visible),.footer-contact a:is(:hover,:focus-visible),.footer-nav a:is(:hover,:focus-visible),.entry:is(:hover,:focus-within) .more,.carte:is(:hover,:focus-within) .wp-block-post-title a,.titre-lien p a:is(:hover,:focus-visible)){background-size:100% 2px}
+:is(.crumbs a,.titre-lien p a):hover{background-size:100% 3px}
 .pole::after{content:"";position:absolute;left:26px;right:26px;bottom:-1px;height:3px;background:var(--coral);transform:scaleX(0);transform-origin:left}
 .pole:is(:hover,:focus-within)::after{transform:none}
 .row:hover h3{color:var(--blue)}
@@ -207,6 +254,12 @@ header.wp-block-template-part{position:sticky;top:0;z-index:50}
   a.wp-element-button:active,.portal a:active{transform:none;box-shadow:none}
   .site-logo a:hover img{transform:scale(1.03)}
   :is(.pole,.entry):hover img{transform:translateY(-5px)}
+  .visuel span{transition:transform .35s cubic-bezier(.3,.7,.2,1)}
+  .carte img{transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+  .is-style-ressources li{transition:background-color .2s ease,transform .3s ease}
+  .carte:hover .visuel span{transform:scale(1.07)}
+  .carte:hover img{transform:scale(1.05)}
+  .is-style-ressources li:hover{transform:translateX(6px)}
   .split figure:hover img,.shield:hover img{transform:scale(1.05)}
   .row:hover h3,.footer-links a:hover{transform:translateX(6px)}
   .footer-links a{display:inline-block}

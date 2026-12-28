@@ -1,20 +1,82 @@
 <!-- wp:template-part {"slug":"header","tagName":"header"} /-->
 
 <!-- wp:group {"tagName": "main", "style": {"spacing": {"margin": {"top": "0"}, "blockGap": "0"}}, "layout": {"type": "default"}} -->
-<main class="wp-block-group" style="margin-top:0"><!-- wp:group {"align": "full", "className": "hero hero-post", "layout": {"type": "constrained"}} -->
-<div class="wp-block-group alignfull hero hero-post"><!-- wp:group {"align": "wide", "className": "", "layout": {"type": "default"}} -->
-<div class="wp-block-group alignwide"><!-- wp:post-date {"format":"j F Y"} /-->
+<main class="wp-block-group" style="margin-top:0"><!-- wp:group {"tagName": "section", "align": "full", "className": "hero hero-article", "layout": {"type": "constrained"}} -->
+<section class="wp-block-group alignfull hero hero-article"><!-- wp:group {"align": "wide", "className": "hero-grid", "layout": {"type": "default"}} -->
+<div class="wp-block-group alignwide hero-grid"><!-- wp:group {"className": "hero-text", "layout": {"type": "default"}} -->
+<div class="wp-block-group hero-text"><!-- wp:paragraph {"className": "crumbs"} -->
+<p class="crumbs"><a href="/">Tribeca</a> / <a href="/blog/">Actualités</a></p>
+<!-- /wp:paragraph -->
 
-<!-- wp:post-title {"level":1} /--></div>
-<!-- /wp:group --></div>
+<!-- wp:post-title {"level":1} /-->
+
+<!-- wp:post-excerpt {"className":"hero-lead chapo","excerptLength":60} /--></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"className": "section", "layout": {"type": "constrained"}} -->
-<div class="wp-block-group section"><!-- wp:post-content {"layout":{"type":"constrained"}} /-->
+<!-- wp:post-featured-image {"className":"shield"} /--></div>
+<!-- /wp:group --></section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName": "section", "align": "full", "className": "section", "layout": {"type": "constrained"}} -->
+<section class="wp-block-group alignfull section"><!-- wp:group {"align": "wide", "className": "article-grid", "layout": {"type": "default"}} -->
+<div class="wp-block-group alignwide article-grid"><!-- wp:group {"className": "article-infos", "layout": {"type": "default"}} -->
+<div class="wp-block-group article-infos"><!-- wp:group {"className": "", "layout": {"type": "default"}} -->
+<div class="wp-block-group"><!-- wp:paragraph {"className": "libelle"} -->
+<p class="libelle">Publié le</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:post-date {"format":"j F Y"} /--></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className": "", "layout": {"type": "default"}} -->
+<div class="wp-block-group"><!-- wp:paragraph {"className": "libelle"} -->
+<p class="libelle">Par</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:post-author-name /--></div>
+<!-- /wp:group -->
+
+<!-- wp:post-terms {"term":"category","prefix":"Thème","separator":" "} /-->
+
+<!-- wp:post-terms {"term":"post_tag","prefix":"Étiquettes"} /--></div>
+<!-- /wp:group -->
+
+<!-- wp:post-content {"className":"article-corps","layout":{"type":"default"}} /--></div>
+<!-- /wp:group --></section>
+<!-- /wp:group -->
+
+<!-- wp:pattern {"slug":"tribeca-2026/appel"} /-->
+
+<!-- wp:group {"tagName": "section", "align": "full", "className": "section", "layout": {"type": "constrained"}} -->
+<section class="wp-block-group alignfull section"><!-- wp:group {"align": "wide", "className": "titre-lien", "layout": {"type": "default"}} -->
+<div class="wp-block-group alignwide titre-lien"><!-- wp:heading -->
+<h2 class="wp-block-heading">À lire aussi</h2>
+<!-- /wp:heading -->
 
 <!-- wp:paragraph -->
 <p><a href="/blog/">Toutes les actualités</a></p>
 <!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:query {"queryId": 3, "query": {"perPage": 3, "pages": 0, "offset": 0, "postType": "post", "order": "desc", "orderBy": "date", "inherit": false, "tb26": "autres"}, "align": "wide", "className": "news"} -->
+<div class="wp-block-query alignwide news"><!-- wp:post-template -->
+<!-- wp:group {"className": "carte", "layout": {"type": "default"}} -->
+<div class="wp-block-group carte"><!-- wp:post-featured-image /-->
+
+<!-- wp:group {"className": "carte-texte", "layout": {"type": "default"}} -->
+<div class="wp-block-group carte-texte"><!-- wp:group {"className": "meta", "layout": {"type": "default"}} -->
+<div class="wp-block-group meta"><!-- wp:post-terms {"term":"category","separator":" "} /-->
+
+<!-- wp:post-date {"format":"j F Y"} /--></div>
+<!-- /wp:group -->
+
+<!-- wp:post-title {"level":3,"isLink":true} /-->
+
+<!-- wp:post-excerpt {"excerptLength":22} /--></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+<!-- /wp:post-template --></div>
+<!-- /wp:query --></section>
 <!-- /wp:group --></main>
 <!-- /wp:group -->
 

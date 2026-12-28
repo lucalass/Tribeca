@@ -19,6 +19,7 @@
 <!-- wp:navigation-link {"label": "Communications Unifiées", "url": "/services/communications-unifiees/", "kind": "custom"} /-->
 <!-- wp:navigation-link {"label": "Maintenance et Supervision", "url": "/services/maintenance-et-supervision/", "kind": "custom"} /-->
 <!-- /wp:navigation-submenu -->
+<!-- wp:navigation-link {"label": "Actualités", "url": "/blog/", "kind": "custom"} /-->
 <!-- wp:navigation-link {"label": "Contact", "url": "/contact/", "kind": "custom"} /-->
 <!-- wp:navigation-link {"label": "Portail Client", "url": "https://tribeca-it.atlassian.net/servicedesk/customer/portals", "kind": "custom", "className": "portal"} /-->
 <!-- /wp:navigation --></div>

@@ -263,19 +263,33 @@
 <!-- /wp:group -->
 
 <!-- wp:group {"tagName": "section", "align": "full", "className": "section", "layout": {"type": "constrained"}} -->
-<section class="wp-block-group alignfull section"><!-- wp:group {"align": "wide", "className": "", "layout": {"type": "default"}} -->
-<div class="wp-block-group alignwide"><!-- wp:heading -->
+<section class="wp-block-group alignfull section"><!-- wp:group {"align": "wide", "className": "titre-lien", "layout": {"type": "default"}} -->
+<div class="wp-block-group alignwide titre-lien"><!-- wp:heading -->
 <h2 class="wp-block-heading">Actualités</h2>
-<!-- /wp:heading --></div>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p><a href="/blog/">Toutes les actualités</a></p>
+<!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
 <!-- wp:query {"queryId": 1, "query": {"perPage": 3, "pages": 0, "offset": 0, "postType": "post", "order": "desc", "orderBy": "date", "inherit": false}, "align": "wide", "className": "news"} -->
 <div class="wp-block-query alignwide news"><!-- wp:post-template -->
-<!-- wp:post-date {"format":"j F Y"} /-->
+<!-- wp:group {"className": "carte", "layout": {"type": "default"}} -->
+<div class="wp-block-group carte"><!-- wp:post-featured-image /-->
+
+<!-- wp:group {"className": "carte-texte", "layout": {"type": "default"}} -->
+<div class="wp-block-group carte-texte"><!-- wp:group {"className": "meta", "layout": {"type": "default"}} -->
+<div class="wp-block-group meta"><!-- wp:post-terms {"term":"category","separator":" "} /-->
+
+<!-- wp:post-date {"format":"j F Y"} /--></div>
+<!-- /wp:group -->
 
 <!-- wp:post-title {"level":3,"isLink":true} /-->
 
-<!-- wp:post-excerpt {"moreText":"Lire la suite","excerptLength":22} /-->
+<!-- wp:post-excerpt {"excerptLength":22} /--></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
 <!-- /wp:post-template --></div>
 <!-- /wp:query --></section>
 <!-- /wp:group -->

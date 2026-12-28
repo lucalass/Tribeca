@@ -18,3 +18,8 @@ Retirer `<meta name="robots" content="noindex">` et le bandeau « maquette », b
 ## Thème WordPress
 Le dossier `wordpress/tribeca/` contient le thème bloc WordPress issu de cette maquette (sans Elementor).
 Installation et migration : voir `wordpress/tribeca/readme.txt`.
+
+## Nouvelle maquette (Tribeca 2026)
+- Thème WordPress : `wordpress/tribeca-2026/`
+- Aperçu statique pour GitHub Pages : `tribeca-2026/index.html`, publié sur https://lucalass.github.io/Tribeca/tribeca-2026/
+  (GitHub Pages n'exécute pas WordPress : l'aperçu est un export du rendu du thème)

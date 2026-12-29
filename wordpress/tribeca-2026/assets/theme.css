@@ -161,6 +161,8 @@ header.wp-block-template-part{position:sticky;top:0;z-index:50}
 .article-corps>p:first-child{font-size:clamp(19px,1.8vw,23px);line-height:1.5}
 .article-corps>h2{font-size:32px;margin:44px 0 18px}
 .article-corps img{border-radius:10px;height:auto}
+.article-corps figure{margin:36px 0}
+.article-corps figcaption{margin-top:8px;font-size:15px;color:var(--muted)}
 .is-style-ressources{list-style:none;padding:0}
 .is-style-ressources li{position:relative;display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px;padding:20px 22px;margin-bottom:10px;background:var(--pale);border-radius:8px;color:var(--muted)}
 .is-style-ressources a{color:var(--night);font-weight:600;text-decoration:none}

@@ -67,8 +67,13 @@ function tb26_create_pages() {
 		}
 		$article['post_status']   = 'publish';
 		$article['post_category'] = array_filter( array( $themes[ $article['theme'] ] ) );
-		unset( $article['theme'] );
-		wp_insert_post( wp_slash( $article ) );
+		$image                    = $article['image'] ?? null;
+		$article['post_content']  = str_replace( '%THEME%', get_theme_file_uri(), $article['post_content'] );
+		unset( $article['theme'], $article['image'] );
+		$post_id = wp_insert_post( wp_slash( $article ) );
+		if ( $image && $post_id ) {
+			tb26_image_article( $post_id, $image[0], $image[1] );
+		}
 		$created[] = $article['post_title'];
 	}
 
@@ -100,4 +105,23 @@ function tb26_pages_screen() {
 	wp_nonce_field( 'tb26_pages' );
 	submit_button( 'Créer les pages manquantes', 'primary', 'tb26_create' );
 	echo '</form></div>';
+}
+
+/**
+ * Copie une photo du thème dans la médiathèque et la met en avant sur l'article.
+ *
+ * @param int    $post_id Article.
+ * @param string $file    Fichier de assets/articles.
+ * @param string $alt     Texte alternatif.
+ */
+function tb26_image_article( $post_id, $file, $alt ) {
+	require_once ABSPATH . 'wp-admin/includes/image.php';
+	$upload = wp_upload_bits( $file, null, file_get_contents( get_theme_file_path( 'assets/articles/' . $file ) ) );
+	if ( ! empty( $upload['error'] ) ) {
+		return;
+	}
+	$id = wp_insert_attachment( array( 'post_mime_type' => 'image/webp', 'post_title' => $alt, 'post_status' => 'inherit' ), $upload['file'], $post_id );
+	wp_update_attachment_metadata( $id, wp_generate_attachment_metadata( $id, $upload['file'] ) );
+	update_post_meta( $id, '_wp_attachment_image_alt', $alt );
+	set_post_thumbnail( $post_id, $id );
 }
